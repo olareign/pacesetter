@@ -1,3 +1,32 @@
+# Pacesetter Cleaning Website
+
+The website for Pacesetter, a UK cleaning company.
+
+## Pages
+
+- **Home**: hero, services overview, why choose us, testimonials and a call to action.
+- **Services**: residential, office, commercial, end of tenancy and deep cleaning.
+- **About**: the company story, values and key stats.
+- **Contact**: contact form and contact details.
+- A sitemap for search engines and a custom 404 page.
+
+## Built with
+
+- Next.js (App Router), React and TypeScript
+- Tailwind CSS
+- Lucide and React Icons
+
+## Run it locally
+
+```bash
+pnpm install
+pnpm dev
+```
+
+Then open http://localhost:3000. No environment variables are needed.
+
+---
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
